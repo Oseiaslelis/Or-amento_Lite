@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="118" fill="#0b1f3a"/>
+  <rect x="72" y="72" width="368" height="368" rx="92" fill="#fff"/>
+  <text x="256" y="303" text-anchor="middle" font-family="Arial,sans-serif" font-size="138" font-weight="900" fill="#0b1f3a">OSK</text>
+</svg>
